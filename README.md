@@ -36,3 +36,10 @@ The owner issues one-use access links and can extend, reset or revoke a demo. Sa
 Python · aiogram 3 · PostgreSQL · SQLAlchemy · Alembic · Redis · Docker Compose
 
 This repository presents the project. Application code and deployment settings are private. The campaign and collection images were generated with AI for Luna.
+
+## Actual demo output
+
+The application generates a Persian receipt after payment and renders a sales chart from each shop's own order history. Both examples below use synthetic data.
+
+![Example receipt in tomans](receipt.jpg)
+![Seven-day sales report](sales.jpg)
