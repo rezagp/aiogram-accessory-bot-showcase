@@ -11,7 +11,7 @@ Luna is a fictional women's accessories boutique. A shopper can browse 42 produc
 ## Try a purchase
 
 1. Open the necklace above, pick a finish and go to the cart.
-2. Choose a fictional recipient. Add gift wrapping or enter **LUNA10** on a qualifying order.
+2. Choose a shipping method. A sample address is already filled in. Add gift wrapping or enter **LUNA10** on a qualifying order.
 3. Try a failed payment, then retry successfully. Open the receipt and follow the order from the orders menu.
 
 No payment details, phone number or real address are needed. Nothing is charged or shipped.
