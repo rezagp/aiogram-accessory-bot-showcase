@@ -20,7 +20,7 @@ No payment details, phone number or real address are needed. Nothing is charged 
 
 ## Behind the counter
 
-An invited reviewer gets an independent shop for 72 hours. Switch between customer and manager views to see a price change immediately, process a new order or test a restock notification.
+An invited reviewer gets an independent shop for 24 hours, 72 hours or one week, starting on first use. Switch between customer and manager views to see a price change immediately, process a new order or test a restock notification.
 
 | Area | What a reviewer can do |
 | --- | --- |
